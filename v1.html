@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Padel Americano - Pisteenlasku</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 1.5rem;
+      background: #f5f5f5;
+      color: #222;
+    }
+    h1, h2 { margin-top: 0; }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+    }
+    .round { margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid #e0e0e0; }
+    .round:last-of-type { border-bottom: none; padding-bottom: 0; margin-bottom: 1rem; }
+    .round-header { font-weight: 600; margin-bottom: 0.5rem; }
+    .match {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 0.5rem 1rem;
+      padding: 0.5rem 0;
+      align-items: center;
+    }
+    .teams { font-size: 0.95rem; }
+    .score-inputs { display: inline-flex; align-items: center; gap: 0.25rem; font-size: 0.9rem; }
+    .score-inputs input {
+      width: 3rem;
+      padding: 0.2rem 0.3rem;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      text-align: center;
+    }
+    button {
+      margin-top: 1rem;
+      padding: 0.7rem 1.2rem;
+      font-size: 1rem;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      background: #007bff;
+      color: #fff;
+      font-weight: 600;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    }
+    button:hover { filter: brightness(0.95); }
+    #results { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid #e0e0e0; }
+    @media (max-width: 600px) {
+      .match { grid-template-columns: 1fr; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Padel Americano - Pisteenlasku</h1>
+    <p>Täytä pisteet – tiedot tallettuvat selaimen muistiin automaattisesti.</p>
+
+    <!-- Kierros 1 -->
+    <div class="round">
+      <div class="round-header">Kierros 1 (16.35–16.45)</div>
+
+      <div class="match" data-team1="Miikka,Halonen" data-team2="Tero,VP">
+        <div class="teams">
+          <strong>Kenttä 1:</strong>
+          Miikka &amp; Halonen vs Tero &amp; VP
+        </div>
+        <div class="score-inputs">
+          <label>
+            <input type="number" min="0" step="1" class="score-team1" /> –
+          </label>
+          <label>
+            <input type="number" min="0" step="1" class="score-team2" />
+          </label>
+        </div>
+      </div>
+
+      <div class="match" data-team1="Patu,Tumppi" data-team2="Hyrrä,Perro">
+        <div class="teams">
+          <strong>Kenttä 2:</strong>
+          Patu &amp; Tumppi vs Hyrrä &amp; Perro
+        </div>
+        <div class="score-inputs">
+          <label>
+            <input type="number" min="0" step="1" class="score-team1" /> –
+          </label>
+          <label>
+            <input type="number" min="0" step="1" class="score-team2" />
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kierros 2 -->
+    <div class="round">
+      <div class="round-header">Kierros 2 (16.47–16.57)</div>
+
+      <div class="match" data-team1="Miikka,Tero" data-team2="Tumppi,Perro">
+        <div class="teams">
+          <strong>Kenttä 1:</strong>
+          Miikka &amp; Tero vs Tumppi &amp; Perro
+        </div>
+        <div class="score-inputs">
+          <label>
+            <input type="number" min="0" step="1" class="score-team1" /> –
+          </label>
+          <label>
+            <input type="number" min="0" step="1" class="score-team2" />
+          </label>
+        </div>
+      </div>
+
+      <div class="match" data-team1="Halonen,VP" data-team2="Patu,Hyrrä">
+        <div class="teams">
+          <strong>Kenttä 2:</strong>
+          Halonen &amp; VP vs Patu &amp; Hyrrä
+        </div>
+        <div class="score-inputs">
+          <label>
+            <input type="number" min="0" step="1" class="score-team1" /> –
+          </label>
+          <label>
+            <input type="number" min="0" step="1" class="score-team2" />
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kierros 3 -->
+    <div class="round">
+      <div class="round-header">Kierros 3 (16.59–17.09)</div>
+
+      <div class="match" data-team1="Miikka,Perro" data-team2="Halonen,Hyrrä">
+        <div class="teams">
+          <strong>Kenttä 1:</strong>
+          Miikka &amp; Perro vs Halonen &amp; Hyrrä
+        </div>
+        <div class="score-inputs">
+          <label>
+            <input type="number" min="0" step="1" class="score-team1" /> –
+          </label>
+          <label>
+            <input type="number" min="0" step="1" class="score-team2" />
+          </label>
+        </div>
+      </div>
+
+      <div class="match" data-team1="Tero,Tumppi" data-team2="Patu,VP">
+        <div class="teams">
+          <strong>Kenttä 2:</strong>
+          Tero &amp; Tumppi vs Patu &amp; VP
+        </div>
+        <div class="score-inputs">
+          <label>
+            <input type="number" min="0" step="1" class="score-team1" /> –
+          </label>
+          <label>
+            <input type="number" min="0" step="1" class="score-team2" />
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kierros 4 -->
+    <div class="round">
+      <div class="round-header">Kierros 4 (17.11–17.21)</div>
+
+      <div class="match" data-team1="Miikka,Tumppi" data-team2="Tero,Patu">
+        <div class="teams">
+          <strong>Kenttä 1:</strong>
+          Miikka &amp; Tumppi vs Tero &amp; Patu
+        </div>
+        <div class="score-inputs">
+          <label>
+            <input type="number" min="0" step="1" class="score-team1" /> –
+          </label>
+          <label>
+            <input type="number" min="0" step="1" class="score-team2" />
+          </label>
+        </div>
+      </div>
+
+      <div class="match" data-team1="Halonen,Perro" data-team2="Hyrrä,VP">
+        <div class="teams">
+          <strong>Kenttä 2:</strong>
+          Halonen &amp; Perro vs Hyrrä &amp; VP
+        </div>
+        <div class="score-inputs">
+          <label>
+            <input type="number" min="0" step="1" class="score-team1" /> –
+          </label>
+          <label>
+            <input type="number" min="0" step="1" class="score-team2" />
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kierros 5 -->
+    <div class="round">
+      <div class="round-header">Kierros 5 (17.23–17.33)</div>
+
+      <div class="match" data-team1="Miikka,Patu" data-team2="VP,Perro">
+        <div class="teams">
+          <strong>Kenttä 1:</strong>
+          Miikka &amp; Patu vs VP &amp; Perro
+        </div>
+        <div class="score-inputs">
+          <label>
+            <input type="number" min="0" step="1" class="score-team1" /> –
+          </label>
+          <label>
+            <input type="number" min="0" step="1" class="score-team2" />
+          </label>
+        </div>
+      </div>
+
+      <div class="match" data-team1="Halonen,Tumppi" data-team2="Tero,Hyrrä">
+        <div class="teams">
+          <strong>Kenttä 2:</strong>
+          Halonen &amp; Tumppi vs Tero &amp; Hyrrä
+        </div>
+        <div class="score-inputs">
+          <label>
+            <input type="number" min="0" step="1" class="score-team1" /> –
+          </label>
+          <label>
+            <input type="number" min="0" step="1" class="score-team2" />
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kierros 6 -->
+    <div class="round">
+      <div class="round-header">Kierros 6 (17.35–17.45) – vain Kenttä 1</div>
+
+      <div class="match" data-team1="Halonen,Patu" data-team2="Tero,Perro">
+        <div class="teams">
+          <strong>Kenttä 1:</strong>
+          Halonen &amp; Patu vs Tero &amp; Perro
+        </div>
+        <div class="score-inputs">
+          <label>
+            <input type="number" min="0" step="1" class="score-team1" /> –
+          </label>
+          <label>
+            <input type="number" min="0" step="1" class="score-team2" />
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kierros 7 -->
+    <div class="round">
+      <div class="round-header">Kierros 7 (17.47–17.57) – vain Kenttä 1</div>
+
+      <div class="match" data-team1="Miikka,Hyrrä" data-team2="Tumppi,VP">
+        <div class="teams">
+          <strong>Kenttä 1:</strong>
+          Miikka &amp; Hyrrä vs Tumppi &amp; VP
+        </div>
+        <div class="score-inputs">
+          <label>
+            <input type="number" min="0" step="1" class="score-team1" /> –
+          </label>
+          <label>
+            <input type="number" min="0" step="1" class="score-team2" />
+          </label>
+        </div>
+      </div>
+    </div>
+
+     <button id="calculate">Laske tulokset</button>
+    <button id="reset">Tyhjennä kaikki</button>
+
+    <div id="results">
+      <h2>Pelaajien pistetilanne</h2>
+      <p>Syötä pisteet ja paina “Laske tulokset”.</p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = "padelAmericanoScores_v1";
+
+      // Pelaajat
+      const players = ["Miikka","Halonen","Tero","VP","Patu","Tumppi","Hyrrä","Perro"];
+
+      // ---- LocalStorage Funktiot ----
+      function loadSavedScores() {
+        const data = localStorage.getItem(STORAGE_KEY);
+        if (!data) return;
+
+        const saved = JSON.parse(data);
+        const matches = document.querySelectorAll(".match");
+
+        matches.forEach((match, index) => {
+          const score1 = match.querySelector(".score-team1");
+          const score2 = match.querySelector(".score-team2");
+
+          if (saved[index]) {
+            score1.value = saved[index].s1 ?? "";
+            score2.value = saved[index].s2 ?? "";
+          }
+        });
+      }
+
+      function saveScores() {
+        const matches = document.querySelectorAll(".match");
+        const toSave = [];
+
+        matches.forEach(match => {
+          const score1 = match.querySelector(".score-team1").value;
+          const score2 = match.querySelector(".score-team2").value;
+          toSave.push({ s1: score1, s2: score2 });
+        });
+
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(toSave));
+      }
+
+      function resetScores() {
+		if(confirm('Tyhjätäänkö?')) {
+			localStorage.removeItem(STORAGE_KEY);
+			document.querySelectorAll(".score-team1, .score-team2").forEach(input => input.value = "");
+			document.getElementById("results").innerHTML =
+			  "<h2>Pelaajien pistetilanne</h2><p>Syötä pisteet ja paina “Laske tulokset”.</p>";
+		 }
+      }
+
+      // ---- Laskenta ----
+      function calculateScores() {
+        const scores = {};
+        players.forEach(p => scores[p] = 0);
+
+        const matches = document.querySelectorAll(".match");
+
+        matches.forEach(match => {
+          const team1Players = match.dataset.team1.split(",");
+          const team2Players = match.dataset.team2.split(",");
+
+          let s1 = parseInt(match.querySelector(".score-team1").value, 10) || 0;
+          let s2 = parseInt(match.querySelector(".score-team2").value, 10) || 0;
+
+          team1Players.forEach(p => scores[p.trim()] += s1);
+          team2Players.forEach(p => scores[p.trim()] += s2);
+        });
+
+        const scoreArray = Object.entries(scores).sort((a, b) => b[1] - a[1]);
+
+        const resultsDiv = document.getElementById("results");
+        resultsDiv.innerHTML = "<h2>Pelaajien pistetilanne</h2>";
+
+        const list = document.createElement("ol");
+        scoreArray.forEach(([name, pts]) => {
+          const li = document.createElement("li");
+          li.textContent = name + " – " + pts + " pistettä";
+          list.appendChild(li);
+        });
+
+        resultsDiv.appendChild(list);
+      }
+
+      // ---- Eventit ----
+      document.getElementById("calculate").addEventListener("click", calculateScores);
+      document.getElementById("reset").addEventListener("click", resetScores);
+
+      document.querySelectorAll(".score-team1, .score-team2").forEach(input => {
+        input.addEventListener("input", saveScores);
+      });
+
+      // Lataa tallennetut arvot sivulle
+      loadSavedScores();
+    })();
+  </script>
+</body>
+</html>
